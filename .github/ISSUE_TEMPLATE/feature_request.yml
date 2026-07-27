@@ -1,0 +1,55 @@
+name: Feature request
+description: Suggest an improvement or new capability for Total Tavern.
+title: "[Feature]: "
+labels:
+  - feature
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the problem first so the proposed improvement can be evaluated
+        in context. Do not include private or account-specific information.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Tournaments
+        - Matchmaking
+        - Leaderboards or statistics
+        - Guides or blogs
+        - Account or profile
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+      description: Explain what you would like Total Tavern to do.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe any workarounds or other approaches you considered.
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add non-sensitive examples, mockups, or links if they help.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I confirm this public request contains no private or security-sensitive information.
+          required: true
