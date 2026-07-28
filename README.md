@@ -32,3 +32,7 @@ Do not post security vulnerabilities or account-specific information publicly.
 New issues receive `needs-triage`. Confirmed reports receive `confirmed`.
 Public issues may be closed when they are duplicates, cannot be reproduced, or
 belong in a private security or account-support channel.
+
+## Support Total Tavern's Developer
+
+If you enjoy using Total Tavern, consider [supporting its developer through GitHub Sponsors](https://github.com/sponsors/Marshall-Hallenbeck).
